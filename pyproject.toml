@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "npidata"
+version = "0.1.0"
+description = "Zero-dependency Python SDK & CLI for the NPIData.net unified CMS NPPES v2.1, Medicare PECOS, Part B utilization, and HHS OIG LEIE exclusion API."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "NPI Data Registry", email = "support@npidata.net" }
+]
+keywords = [
+  "npi",
+  "nppes",
+  "healthcare",
+  "medicare",
+  "pecos",
+  "oig",
+  "leie",
+  "credentialing",
+  "medical-billing",
+  "rcm",
+  "cms"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Healthcare Industry",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+  "Topic :: Software Development :: Libraries :: Python Modules"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://npidata.net/api-docs/"
+Documentation = "https://npidata.net/api-docs/"
+Repository = "https://github.com/pulasena/npidata-python"
+"Bulk NPI Tool" = "https://npidata.net/tools/bulk-npi-checker/"
+"OIG Exclusion Search" = "https://npidata.net/tools/oig-exclusion-search/"
+"Compliance Guides" = "https://npidata.net/clinical-guides/"
+
+[project.scripts]
+npidata = "npidata.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
